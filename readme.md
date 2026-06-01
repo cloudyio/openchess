@@ -1,1 +1,1 @@
-Free chess analysis tool
+Chess game analysis
